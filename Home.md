@@ -1,3 +1,3 @@
 * [Installation](installation)
-* [Configuration](/wiki/configuration)
-* [Developer Notes](/wiki/developer-notes)
+* [Configuration](configuration)
+* [Developer Notes](developer-notes)

@@ -1,4 +1,3 @@
-## Installation
 * Open `data/global.lua`.
 * Add somewhere on top
 ```xml

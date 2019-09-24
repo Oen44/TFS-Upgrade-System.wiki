@@ -1,4 +1,3 @@
-## Developer Notes
 Items from Quests, NPCs or any source other than monster loot won't have Item Level set.
 There are functions to help you overcome this issue.
 ```lua

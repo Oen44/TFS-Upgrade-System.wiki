@@ -1,4 +1,3 @@
-## Configuration
 Every configuration is inside `data/upgrade_system_const.lua`.
 I have added some comments that should explain each property. There are however few special properties for attributes.
 

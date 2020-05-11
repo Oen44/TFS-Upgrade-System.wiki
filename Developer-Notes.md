@@ -26,5 +26,5 @@ item:getType():canHaveItemLevel()
 
 -- Calculate item level based on MonsterType
 -- Returns number >= 1
-calculateItemLevel(MonsterType)
+MonsterType:calculateItemLevel()
 ```

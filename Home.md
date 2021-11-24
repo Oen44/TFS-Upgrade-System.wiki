@@ -1,4 +1,4 @@
-* [Installation](installation)
+* [Installation](Installation-RevScript-&-EventCallback)
 * [Configuration](configuration)
 * [Developer Notes](developer-notes)
 

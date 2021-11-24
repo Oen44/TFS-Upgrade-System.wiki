@@ -58,5 +58,5 @@ target:registerEvent("UpgradeSystemDeath")
 <event type="manachange" name="UpgradeSystemMana" script="upgrade_system_cs.lua" />
 <event type="preparedeath" name="UpgradeSystemPD" script="upgrade_system_cs.lua" />
 ```
-* Download latest version from [Release Page](https://github.com/Oen44/TFS-Upgrade-System/releases/latest).
+* Download 2.4.10 version from [Release Page](https://github.com/Oen44/TFS-Upgrade-System/releases/tag/v2.4.10).
 * Extract and copy content of the archive into your `data`.
